@@ -5,6 +5,25 @@
 
 This repository contains code for creating an Orbital Angular Momentum (OAM) dataset with a noise level of 0.1. Additionally, it includes model training using various deep learning architectures such as DenseNet, AlexNet, MobileNet, ResNet, ResNeXt, WideResNet, ShuffleNet, and SqueezeNet.
 
+## NEW: Trochoidal Laser Pattern Recognition CNN
+
+A dedicated CNN system for trochoidal laser pattern recognition has been added! This includes:
+- Three optimized CNN architectures (Custom, ResNet Transfer Learning, Lightweight)
+- Complete training pipeline with data augmentation and callbacks
+- Flexible inference system for single and batch predictions
+- Comprehensive visualization tools
+
+**Quick Start:**
+```bash
+# Train a model
+python train_trochoidal_cnn.py --data_dir /path/to/oam_dataset --model_type custom --epochs 50
+
+# Make predictions
+python predict_trochoidal_cnn.py --model_path ./models/model.h5 --image_path test.png --visualize
+```
+
+See [CNN_README.md](CNN_README.md) for complete documentation.
+
 ## Dataset Generation
 
 The OAM dataset was created in 10 modes with a noise level of 0.1. Each dataset entry consists of images with distinct modes, providing a diverse set of 1000 image samples.
